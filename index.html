@@ -220,6 +220,18 @@
         margin-bottom: 0.75rem;
     }
 
+    .card-authors {
+        font-size: 0.95rem;
+        color: #a3a3a3;
+        margin-top: -0.5rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .card-authors strong {
+        color: #ffffff;
+        font-weight: 600;
+    }
+
     .card-body {
         color: #a3a3a3;
         font-size: 0.95rem;
@@ -487,8 +499,21 @@
 
       <div class="card experience-card">
         <div class="card-content">
+          <h3 class="card-title text-cyan">Edge AI for Speech-Based Alzheimer&rsquo;s Disease Detection: A Cross-Platform Hardware&ndash;Software Co-Design Using Speech Biomarkers</h3>
+          <div class="card-subtitle">Biomedical Engineering Advances (2026) &bull; DOI: <a href="https://doi.org/10.1016/j.bea.2026.100241" target="_blank" style="color: #1d67f9;">10.1016/j.bea.2026.100241</a></div>
+          <div class="card-authors">Zahid Rashid Sheikh, <strong>Emmanuel ZE Butsana</strong>, Navid Yazdi</div>
+          <p class="card-body">
+            <strong>Abstract Summary:</strong> This paper presents an edge AI system for non-invasive, speech-based Alzheimer&rsquo;s detection built through hardware&ndash;software co-design. A lightweight CNN on log-Mel spectrograms is INT8-quantised and deployed on both a Xilinx Kria KV260 FPGA and an NVIDIA Jetson AGX Orin under matched conditions, making it the first such FPGA-versus-embedded-GPU comparison for this task. The FPGA reaches 84.4% accuracy at 0.876 ms latency and 2.04 mJ per inference, while the Jetson hits 0.137 ms latency and 7,170 inferences per second, with audio preprocessing identified as the dominant end-to-end bottleneck.
+          </p>
+          <a class="project-link" href="https://doi.org/10.1016/j.bea.2026.100241" target="_blank">Read Full Paper &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card experience-card">
+        <div class="card-content">
           <h3 class="card-title text-cyan">Deep Learning-Based Image Analysis for Automated Fruit Sizing</h3>
           <div class="card-subtitle">IEEE Transactions on AgriFood Electronics (2026) &bull; DOI: <a href="https://doi.org/10.1109/TAFE.2026.3718736" target="_blank" style="color: #1d67f9;">10.1109/TAFE.2026.3718736</a></div>
+          <div class="card-authors"><strong>Emmanuel ZE Butsana</strong>, Zahid Rashid Sheikh, Navid Yazdi</div>
           <p class="card-body">
             <strong>Abstract Summary:</strong> This study presents a low-cost framework for automated fruit sizing using standard multiview RGB imagery and an embedded scale reference. By fusing image features with geometric metadata via a dual-branch EfficientNet-B1 CNN, the model achieves a competitive 1.46% MAPE (3.70 mm MAE), delivering a 55% improvement over single-view baselines and outperforming traditional 3D vision setups without expensive hardware.
           </p>
